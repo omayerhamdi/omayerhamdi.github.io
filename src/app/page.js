@@ -1,3 +1,4 @@
+import AboutMe from "@/components/About";
 import Header from "@/components/Header";
 
 
@@ -18,6 +19,7 @@ const Home = () => {
          
          <Header></Header>
           <main className="pt-24 lg:py-24 lg:w-1/2">
+          <AboutMe></AboutMe>
             
           </main>
         </div>
