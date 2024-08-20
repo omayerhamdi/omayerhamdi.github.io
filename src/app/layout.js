@@ -33,7 +33,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      {/* <link rel="icon" href="/favicon.png" /> */}
+      <link rel="icon" href="/icon.svg" />
 
       <body
         className={`${playfair.variable}, ${poppins.variable} ${inter.variable}  max-w-[1480px] mx-auto bg-slate-900 leading-relaxed text-slate-400 antialiased selection:bg-orange-500 selection:text-slate-100 `}>
