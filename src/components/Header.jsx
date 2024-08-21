@@ -12,7 +12,7 @@ const Header = () => {
           Front-End Developer and Elementor Expert
         </h2>
         <p className="mt-4 max-w-xs leading-normal">
-          I build pixel-perfect, accessible products for the web and beyond.
+        I craft dynamic, user-focused websites that deliver seamless experiences.
         </p>
         
 
