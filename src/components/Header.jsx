@@ -39,7 +39,7 @@ const Header = () => {
       <ul className="ml-1 mt-8 flex gap-3 text-xl items-center" aria-label="Social media">
         {/* Your social media links */}
         <a className="hover:text-white" href="https://github.com/omayerhamdi" target="_blank"> <AiFillGithub /> </a>
-        <a className="hover:text-white" href="https://www.linkedin.com/in/omayerhamdi/" target="_blank">< AiFillLinkedin /></a>
+        <a className="hover:text-white" href="https://www.linkedin.com/in/omayerhamdi1/" target="_blank">< AiFillLinkedin /></a>
         <a className="hover:text-white" href="https://twitter.com/omayerhamdi" target="_blank"><FaXTwitter /></a>
         <a className="hover:text-white" href="mailto:omayerhamdi@gmail.com" target="_blank"><AiFillMail /></a>
 
