@@ -161,7 +161,7 @@ const Project = () => {
                                             href="https://dev-metacareusa.pantheonsite.io/"
                                             target="_blank"
                                             rel="noreferrer noopener"
-                                            aria-label="MusicKit.js (opens in a new tab)"
+                                            aria-label=" (opens in a new tab)"
                                         >
                                             <svg
                                                 xmlns="http://www.w3.org/2000/svg"
@@ -184,7 +184,7 @@ const Project = () => {
                                     <li class="mr-4">
                                         <a
                                             class="relative mt-2 inline-flex items-center text-sm font-medium text-slate-300 hover:text-orange-500 focus-visible:text-orange-500"
-                                            href="https://bizup360.net/transforming-healthcare-through-innovative-website-development/"
+                                            href="https://dev-metacareusa.pantheonsite.io"
                                             target="_blank"
                                             rel="noreferrer noopener"
                                             aria-label="9to5Mac (opens in a new tab)"
@@ -276,7 +276,7 @@ const Project = () => {
                                             href="https://dev-fotocube.pantheonsite.io/"
                                             target="_blank"
                                             rel="noreferrer noopener"
-                                            aria-label="MusicKit.js (opens in a new tab)"
+                                            aria-label=" (opens in a new tab)"
                                         >
                                             <svg
                                                 xmlns="http://www.w3.org/2000/svg"
@@ -391,7 +391,7 @@ const Project = () => {
                                             href="https://dev-eleganteats.pantheonsite.io/"
                                             target="_blank"
                                             rel="noreferrer noopener"
-                                            aria-label="MusicKit.js (opens in a new tab)"
+                                            aria-label=" (opens in a new tab)"
                                         >
                                             <svg
                                                 xmlns="http://www.w3.org/2000/svg"
@@ -476,18 +476,6 @@ const Project = () => {
                         </div>
                     </li>
                     
-
-                    
-
-                    {/* Project 3 */}
-                    <li className="mb-12">
-                        {/* ... (similar structure for other projects) */}
-                    </li>
-
-                    {/* Project 4 */}
-                    <li className="mb-12">
-                        {/* ... (similar structure for other projects) */}
-                    </li>
                 </ul>
 
 
