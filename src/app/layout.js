@@ -36,10 +36,10 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://omayerhamdi.vercel.app/og-image.jpg",
+        url: "/og-image.jpg",
         width: 800,
         height: 600,
-        alt: "Og Image Alt",
+        alt: "The profile of Omayer Hamdi",
       },
     ],
   },
