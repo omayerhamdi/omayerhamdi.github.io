@@ -61,7 +61,8 @@ export default function RootLayout({ children }) {
         <meta property="og:image:width" content={metadata.openGraph.images[0].width} />
         <meta property="og:image:height" content={metadata.openGraph.images[0].height} />
         <meta property="og:image:alt" content={metadata.openGraph.images[0].alt} />
-        {/* Google index Vrification  */}
+        
+        {/* Google Search Console Verification */}
         <meta name="google-site-verification" content="uy0VYXnXi0EqA_cjnQqvMtlZfI3Fui6zSqjPG89rK0E" />
       </Head>
 
@@ -69,9 +70,7 @@ export default function RootLayout({ children }) {
 
       <body
         className={`${playfair.variable}, ${poppins.variable} ${inter.variable} max-w-[1480px] mx-auto bg-slate-900 leading-relaxed text-slate-400 antialiased selection:bg-orange-500 selection:text-slate-100 `}>
-
         {children}
-
       </body>
     </html>
   );
