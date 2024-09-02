@@ -63,7 +63,7 @@ export default function RootLayout({ children }) {
         <meta property="og:image:alt" content={metadata.openGraph.images[0].alt} />
         
         {/* Google Search Console Verification */}
-        <meta name="google-site-verification" content="uy0VYXnXi0EqA_cjnQqvMtlZfI3Fui6zSqjPG89rK0E" />
+        {/* <meta name="google-site-verification" content="uy0VYXnXi0EqA_cjnQqvMtlZfI3Fui6zSqjPG89rK0E" /> */}
       </Head>
 
       <link rel="icon" href="/icon.svg" />
