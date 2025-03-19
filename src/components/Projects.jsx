@@ -21,7 +21,7 @@ const Project = () => {
                             {/* Project content */}
                             <div className="z-10 sm:order-2 sm:col-span-6">
                                 <h3>
-                                    <a className="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-orange-500 focus-visible:text-orange-500 group/link text-base" href="https://dev-bapsnthat.pantheonsite.io/" target="_blank" rel="noreferrer noopener" aria-label="Baps N That website (opens in a new tab)">
+                                    <a className="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-orange-500 focus-visible:text-orange-500 group/link text-base" href="https://bapsnthat.omayerhamdi.com/" target="_blank" rel="noreferrer noopener" aria-label="Baps N That website (opens in a new tab)">
                                         <span className="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
                                         <span>Catering and Food Truck Website
                                             <span className="inline-block">
@@ -38,7 +38,7 @@ const Project = () => {
                                     <li class="mr-4">
                                         <a
                                             class="relative mt-2 inline-flex items-center text-sm font-medium text-slate-300 hover:text-orange-500 focus-visible:text-orange-500"
-                                            href="https://dev-bapsnthat.pantheonsite.io/"
+                                            href="https://bapsnthat.omayerhamdi.com/"
                                             target="_blank"
                                             rel="noreferrer noopener"
                                             aria-label="Baps N That (opens in a new tab)"
