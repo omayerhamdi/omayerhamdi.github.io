@@ -2,7 +2,7 @@
 
 Personal website of Omayer Hamdi, a WordPress and front-end developer building fast, accessible WordPress and Elementor websites for agencies and growing businesses.
 
-**Live site:** https://omayerhamdi.github.io/omayerhamdi/
+**Live site:** https://omayerhamdi.github.io/
 
 ## Built with
 
@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-The site opens at `http://localhost:4321/omayerhamdi/`.
+The site opens at `http://localhost:4321/`.
 
 ```bash
 npm run build     # build to ./dist
