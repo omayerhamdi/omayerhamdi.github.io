@@ -1,6 +1,7 @@
 ---
 import { profile, sections, socials } from "../data/site";
 import Icon from "./Icon.astro";
+import EmailLink from "./EmailLink.astro";
 ---
 
 <header
@@ -40,23 +41,23 @@ import Icon from "./Icon.astro";
 
   <ul class="ml-1 mt-8 flex items-center" aria-label="Social media">
     {
-      socials.map(({ label, href, icon }) => {
-        const external = !href.startsWith("mailto:");
-        return (
-          <li class="mr-5 shrink-0 text-xs" data-reveal>
-            <a
-              class="block transition hover:text-slate-200"
-              href={href}
-              target={external ? "_blank" : undefined}
-              rel={external ? "noreferrer noopener" : undefined}
-              aria-label={external ? `${label} (opens in a new tab)` : label}
-              title={label}
-            >
-              <Icon name={icon} />
-            </a>
-          </li>
-        );
-      })
+      socials.map(({ label, href, icon }) => (
+        <li class="mr-5 shrink-0 text-xs" data-reveal>
+          <a
+            class="block transition hover:text-slate-200"
+            href={href}
+            target="_blank"
+            rel="noreferrer noopener"
+            aria-label={`${label} (opens in a new tab)`}
+            title={label}
+          >
+            <Icon name={icon} />
+          </a>
+        </li>
+      ))
     }
+    <li class="mr-5 shrink-0 text-xs" data-reveal>
+      <EmailLink />
+    </li>
   </ul>
 </header>

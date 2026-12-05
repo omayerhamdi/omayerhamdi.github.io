@@ -20,12 +20,16 @@ export const profile = {
 
 export type Social = { label: string; href: string; icon: string };
 
+// The email address is stored encoded (each character XOR 0x2a, as hex), so it never
+// appears as plain text in this repository or in the built HTML. The page decodes it
+// only when a visitor hovers, focuses or clicks the link. See EmailLink.astro.
+export const emailCode = "45474b534f58424b474e436a4d474b434604494547";
+
 export const socials: Social[] = [
   { label: "GitHub", href: "https://github.com/omayerhamdi", icon: "github" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/omayerhamdi", icon: "linkedin" },
   { label: "X", href: "https://x.com/OmayerHamdi", icon: "x" },
   { label: "Instagram", href: "https://www.instagram.com/omayerhamdi", icon: "instagram" },
-  { label: "Email", href: "mailto:omayerhamdi@gmail.com", icon: "email" },
 ];
 
 export const sections = [

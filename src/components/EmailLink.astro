@@ -1,0 +1,44 @@
+---
+import { emailCode } from "../data/site";
+import Icon from "./Icon.astro";
+---
+
+<!--
+  Spam protection: the HTML holds only an encoded string, never the address or a
+  mailto link. A real visitor's hover, focus or click turns it into a working mailto
+  link; scrapers reading the page source find nothing they can use.
+-->
+<a
+  class="block transition hover:text-slate-200"
+  href="#email"
+  data-email={emailCode}
+  aria-label="Email"
+  title="Email"
+>
+  <Icon name="email" />
+</a>
+
+<script>
+  const decode = (hex: string) =>
+    (hex.match(/../g) ?? []).map((h) => String.fromCharCode(parseInt(h, 16) ^ 0x2a)).join("");
+
+  document.querySelectorAll<HTMLAnchorElement>("a[data-email]").forEach((link) => {
+    const reveal = () => {
+      if (link.dataset.email) {
+        link.href = `mailto:${decode(link.dataset.email)}`;
+        delete link.dataset.email;
+      }
+    };
+    ["pointerenter", "focus", "touchstart"].forEach((type) =>
+      link.addEventListener(type, reveal, { once: true, passive: true })
+    );
+    // Keyboard or assistive-tech activation without a prior focus event.
+    link.addEventListener("click", (event) => {
+      if (link.getAttribute("href") === "#email") {
+        event.preventDefault();
+        reveal();
+        window.location.href = link.href;
+      }
+    });
+  });
+</script>
