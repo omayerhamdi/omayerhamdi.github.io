@@ -1,0 +1,25 @@
+<!-- A soft light that follows the mouse on large screens. -->
+<div
+  id="spotlight"
+  aria-hidden="true"
+  class="pointer-events-none fixed inset-0 z-30 hidden transition duration-300 lg:absolute lg:block"
+>
+</div>
+
+<script>
+  const spotlight = document.getElementById("spotlight");
+  let frame = 0;
+
+  window.addEventListener(
+    "pointermove",
+    (e) => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (spotlight) {
+          spotlight.style.background = `radial-gradient(600px at ${e.pageX}px ${e.pageY}px, rgba(29, 78, 216, 0.15), transparent 80%)`;
+        }
+      });
+    },
+    { passive: true }
+  );
+</script>

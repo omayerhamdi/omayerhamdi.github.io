@@ -1,45 +1,45 @@
-# Omar Mayer Hamdi
+# Omayer Hamdi
 
-**UX‑Focused, SEO‑Ready & AI‑Search‑Friendly Websites for Agencies & Premium Businesses**
+Personal website of Omayer Hamdi, a WordPress and front-end developer building fast, accessible WordPress and Elementor websites for agencies and growing businesses.
 
-Hi — I’m Omar (omayerhamdi). I design and build fast, accessible, and SEO-optimized websites and web experiences. I focus on clarity, performance, and searchability so agencies and premium businesses can present their services clearly and convert visitors reliably.
+**Live site:** https://omayerhamdi.github.io/omayerhamdi/
 
-Website: https://omayerhamdi.com
-LinkedIn: https://www.linkedin.com/in/omayer-hamdi/
-GitHub: https://github.com/omayerhamdi
+## Built with
 
----
+- [Astro](https://astro.build) for a static, zero-JavaScript-by-default site
+- [Tailwind CSS](https://tailwindcss.com) for styling
+- [Inter](https://rsms.me/inter/) typeface, self-hosted through Fontsource
+- [Phosphor](https://phosphoricons.com) icons
+- GitHub Actions and GitHub Pages for deployment
 
-## About
+## Run it locally
 
-I primarily work with JavaScript, React, and Next.js, and I currently do a lot of WordPress work for clients and agencies. I also use Astro occasionally for ultra‑fast static sites. I combine UX-first design with technical best practices (accessibility, structured data, and performance) to build sites that are both delightful and discoverable.
+```bash
+npm install
+npm run dev
+```
 
-## What I build
+The site opens at `http://localhost:4321/omayerhamdi/`.
 
-- UX-first marketing and business websites
-- SEO-optimized static and dynamic sites
-- AI-search-friendly content architectures and search experiences
-- WordPress themes and headless WordPress integrations
+```bash
+npm run build     # build to ./dist
+npm run preview   # preview the build
+```
 
-## Core technologies
+## Project structure
 
-- JavaScript, TypeScript, React, Next.js
-- WordPress (themes, plugins, headless setups)
-- Astro (occasional projects), HTML, CSS
-- SEO: metadata, structured data (JSON‑LD), sitemaps
-- Tooling: Git, GitHub Actions, Vercel, Netlify
+```text
+src/
+├── assets/projects/   Project images, optimised at build time
+├── components/        Header, About, Experience, Projects, Footer, Spotlight
+├── data/site.ts       All site copy: profile, about, experience, projects
+├── layouts/Base.astro Page shell and meta tags
+├── pages/index.astro  The single page, plus navigation and reveal scripts
+└── styles/global.css  Tailwind import and theme
+```
 
-## Selected projects
+To update text, experience or projects, edit `src/data/site.ts`.
 
-- Phoenix — public site & style foundation (https://github.com/omayerhamdi/phoenix)
-- The-List — minimal listing site prototype (https://github.com/omayerhamdi/the-list)
-- Moretti Consulting — marketing website (private)
-- Longvine — Astro content site (private)
+## Deployment
 
-## Contact / Work with me
-
-If you'd like to collaborate or discuss a project, visit my website (https://omayerhamdi.com) or connect on LinkedIn (https://www.linkedin.com/in/omayer-hamdi/). For project inquiries, use the contact form on my website — I typically respond within 48 hours.
-
----
-
-If you’d like any additions — metrics, client testimonials, case study links, or screenshots — tell me which items to include and I’ll update this README accordingly.
+Every push to `main` builds the site and publishes it to GitHub Pages through `.github/workflows/deploy.yml`.

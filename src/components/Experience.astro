@@ -1,0 +1,36 @@
+---
+import { experience } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+import Tags from "./Tags.astro";
+---
+
+<section
+  id="experience"
+  class="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+  aria-label="Work experience"
+>
+  <SectionHeading>Experience</SectionHeading>
+  <ol class="group/list">
+    {
+      experience.map((job) => (
+        <li class="mb-12" data-reveal>
+          <div class="group relative grid pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50">
+            <div class="absolute -inset-x-4 -inset-y-4 z-0 hidden rounded-md transition motion-reduce:transition-none lg:-inset-x-6 lg:block lg:group-hover:bg-slate-800/50 lg:group-hover:shadow-[inset_0_1px_0_0_rgba(148,163,184,0.1)] lg:group-hover:drop-shadow-lg" />
+            <p class="z-10 mb-2 mt-1 text-xs font-semibold uppercase tracking-wide text-slate-500 sm:col-span-2">
+              {job.period}
+            </p>
+            <div class="z-10 sm:col-span-6">
+              <h3 class="font-medium leading-snug text-slate-200">
+                <span class="text-base transition group-hover:text-teal-300">
+                  {job.title} · {job.org}
+                </span>
+              </h3>
+              <p class="mt-2 text-sm leading-normal">{job.text}</p>
+              <Tags items={job.tags} />
+            </div>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</section>

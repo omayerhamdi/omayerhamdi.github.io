@@ -1,0 +1,23 @@
+---
+// Phosphor icons (fill weight), inlined so they inherit the text colour.
+import github from "@phosphor-icons/core/assets/fill/github-logo-fill.svg?raw";
+import linkedin from "@phosphor-icons/core/assets/fill/linkedin-logo-fill.svg?raw";
+import x from "@phosphor-icons/core/assets/fill/x-logo-fill.svg?raw";
+import instagram from "@phosphor-icons/core/assets/fill/instagram-logo-fill.svg?raw";
+import email from "@phosphor-icons/core/assets/fill/envelope-simple-fill.svg?raw";
+
+const icons: Record<string, string> = { github, linkedin, x, instagram, email };
+
+interface Props {
+  name: string;
+  class?: string;
+}
+
+const { name, class: className = "h-6 w-6" } = Astro.props;
+const svg = icons[name].replace(
+  "<svg",
+  `<svg class="${className}" fill="currentColor" aria-hidden="true" focusable="false"`
+);
+---
+
+<Fragment set:html={svg} />
